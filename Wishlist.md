@@ -1,0 +1,24 @@
+# MIRLCa
+
+## Training mode
+
+* Make training incremental and persistent across sessions. Ideally, some accounting about the files downloaded should be in place so to avoid repeated downloads biasing the training.
+
+## Performance mode
+
+# MIRLC2.0
+
+## Additional features
+
+* Combine 2 features: pitch and duration, for example.
+* Add parameters/filters to a random query: e.g. giving a range for the min-max duration.
+* Replace a sound (instead of adding a sound).
+* Copy an existing group.
+* Add a free method that frees the dictionary and buffers.
+* Trim the initial silence in downloaded recordings.
+* Be able to specify the playback mode (sequential/parallel) before the sounds start playing (trying to do so now, causes an error).
+* Ability to incorporate batch file processing so that you could slice a sample up into multiple snippets and plays those samples back randomly, a sort of granular approach.
+
+## Bugs
+
+* Check that the sound has been downloaded before attempting to playing it.
