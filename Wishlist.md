@@ -23,3 +23,7 @@
 ## Bugs
 
 * Check that the sound has been downloaded before attempting to playing it.
+
+## Documentation
+
+* Add documentation on SC Help Files
