@@ -19,6 +19,7 @@
 * Be able to specify the playback mode (sequential/parallel) before the sounds start playing (trying to do so now, causes an error).
 * Ability to incorporate batch file processing so that you could slice a sample up into multiple snippets and plays those samples back randomly, a sort of granular approach.
 * Avoid downloading duplicated sounds.
+* API key as argument of the constructor (same for MIRLCa).
 
 ## Bugs
 
