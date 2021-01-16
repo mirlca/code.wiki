@@ -3,6 +3,7 @@
 ## Training mode
 
 * Make training incremental and persistent across sessions. Ideally, some accounting about the files downloaded should be in place so to avoid repeated downloads biasing the training.
+* Create subfolders for the "ok" and "ko" sounds.
 
 ## Performance mode
 
@@ -24,6 +25,7 @@
 ## Bugs
 
 * Check that the sound has been downloaded before attempting to playing it.
+* Catch when a sound is not downloaded.
 
 ## Documentation
 
