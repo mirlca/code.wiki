@@ -40,3 +40,7 @@
 ## Documentation
 
 * Add documentation on SC Help Files
+
+# Video Tutorials
+
+* Create a video tutorial of training by ID or combined (id + random).
