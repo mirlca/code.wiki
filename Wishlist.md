@@ -44,3 +44,5 @@
 # Video Tutorials
 
 * Create a video tutorial of training by ID or combined (id + random).
+* Create a video tutorial of how to search sounds by ID (either using MIRLC or Freesound).
+* Create a video tutorial of where to locate the files (setting up).
