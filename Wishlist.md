@@ -5,6 +5,7 @@
 * Make training incremental and persistent across sessions. Ideally, some accounting about the files downloaded should be in place so to avoid repeated downloads biasing the training.
 * Create subfolders for the "ok" and "ko" sounds.
 * Instead of random sounds, can we also have the same 130 sounds from the manual training.
+* In training by ID, add a second argument with the good/bad label e.g. a.trainid(3333, "ok").
 
 ## Performance mode
 
@@ -16,9 +17,10 @@
 
 ## Additional features
 
-* Combine 2 features: pitch and duration, for example.
+* Combine 2 features: pitch and duration, for example (combined search and content-based search).
 * Add parameters/filters to a random query: e.g. giving a range for the min-max duration.
 * Replace a sound (instead of adding a sound).
+* Remove a sound.
 * Copy an existing group.
 * Add a free method that frees the dictionary and buffers.
 * Trim the initial silence in downloaded recordings.
@@ -26,11 +28,13 @@
 * Ability to incorporate batch file processing so that you could slice a sample up into multiple snippets and plays those samples back randomly, a sort of granular approach.
 * Avoid downloading duplicated sounds.
 * API key as argument of the constructor (same for MIRLCa).
+* Check if a sound has been already downloaded, do not download it again.
 
 ## Bugs
 
 * Check that the sound has been downloaded before attempting to playing it.
-* Catch when a sound is not downloaded.
+* Catch when a sound is not downloaded not to start the performance functions.
+* Debug sequence (check the logic of the model).
 
 
 ## Documentation
