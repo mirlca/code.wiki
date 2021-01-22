@@ -38,6 +38,7 @@
 * Check that the sound has been downloaded before attempting to playing it.
 * Catch when a sound is not downloaded not to start the performance functions.
 * Debug sequence (check the logic of the model).
+* Check how to save credit files using Atom.
 
 ## Documentation
 
