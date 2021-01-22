@@ -29,12 +29,14 @@
 * Avoid downloading duplicated sounds.
 * API key as argument of the constructor (same for MIRLCa).
 * Check if a sound has been already downloaded, do not download it again.
+* Add the possibility of multichannel (or controlling the output channels (bus numbers)).
 
 ## Bugs
 
 * Check that the sound has been downloaded before attempting to playing it.
 * Catch when a sound is not downloaded not to start the performance functions.
 * Debug sequence (check the logic of the model).
+* If there's autochopped and a fadeout is applied, stop the autochopped.
 
 
 ## Documentation
