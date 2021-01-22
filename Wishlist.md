@@ -9,6 +9,8 @@
 
 ## Performance mode
 
+* Load as many models as wanted. It can be an argument of the instantiation.
+
 ## Bugs
 
 * Sometimes in the process of trainning a sound remains in loop, even if a new sound is called to evaluate. Is there a way to stop a sound?
@@ -36,8 +38,6 @@
 * Check that the sound has been downloaded before attempting to playing it.
 * Catch when a sound is not downloaded not to start the performance functions.
 * Debug sequence (check the logic of the model).
-* If there's autochopped and a fadeout is applied, stop the autochopped.
-
 
 ## Documentation
 
