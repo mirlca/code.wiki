@@ -32,6 +32,12 @@
 * API key as argument of the constructor (same for MIRLCa).
 * Check if a sound has been already downloaded, do not download it again.
 * Add the possibility of multichannel (or controlling the output channels (bus numbers)).
+* Facilitate more control of filtering from Freesound e.g. a subset of sounds.
+* Look into showing a progress bar when sounds are downloading (it only happens in Linux?).
+* Write the decimator from scratch to avoid sc3-plugins as a requirement.
+* Incorporate the license into the text file generated.
+* Mute certain amount of sounds.
+* Filter non-derivative works.
 
 ## Bugs
 
