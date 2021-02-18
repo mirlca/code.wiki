@@ -38,6 +38,7 @@
 * Incorporate the license into the text file generated.
 * Mute certain amount of sounds.
 * Filter non-derivative works.
+* Add method a.credits for live credits.
 
 ## Bugs
 
