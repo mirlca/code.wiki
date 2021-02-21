@@ -11,6 +11,10 @@
 
 * Load as many models as wanted. It can be an argument of the instantiation.
 
+## Overall
+
+* Solve the problem with directories: models vs sounds vs trained sounds.
+
 ## Bugs
 
 * Sometimes in the process of trainning a sound remains in loop, even if a new sound is called to evaluate. Is there a way to stop a sound?
@@ -35,6 +39,9 @@
 * Facilitate more control of filtering from Freesound e.g. a subset of sounds.
 * Look into showing a progress bar when sounds are downloading (it only happens in Linux?).
 * Write the decimator from scratch to avoid sc3-plugins as a requirement.
+* Write a distortion effect that does not require sc3-plugins.
+* Add flanger effect.
+* Add limiter effect.
 * Incorporate the license into the text file generated.
 * Mute certain amount of sounds.
 * Filter non-derivative works.
