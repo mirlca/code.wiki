@@ -42,23 +42,15 @@
 * Write a distortion effect that does not require sc3-plugins.
 * Add flanger effect.
 * Add limiter effect.
-* Incorporate the license into the text file generated.
 * Mute certain amount of sounds.
 * Filter non-derivative works.
-* Add method a.credits for live credits.
 
 ## Bugs
 
-* Check that the sound has been downloaded before attempting to playing it.
-* Catch when a sound is not downloaded not to start the performance functions.
 * Debug sequence (check the logic of the model).
 * Check how to save credit files using Atom or not SC IDE.
 
-## Documentation
-
-* Add documentation on SC Help Files
-
-# Video Tutorials
+# Documentation / Video Tutorials
 
 * Create a video tutorial of training by ID or combined (id + random).
 * Create a video tutorial of how to search sounds by ID (either using MIRLC or Freesound).
