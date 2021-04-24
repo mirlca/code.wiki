@@ -44,6 +44,7 @@
 * Add limiter effect.
 * Mute certain amount of sounds.
 * Filter non-derivative works.
+* Playup, and playdown&up.
 
 ## Bugs
 
