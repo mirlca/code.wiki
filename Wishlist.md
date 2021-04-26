@@ -10,6 +10,7 @@
 ## Performance mode
 
 * Load as many models as wanted. It can be an argument of the instantiation.
+* Be able to configure what candidate of the list of best candidates to retrieve: random, 2nd and 3rd, etc.
 
 ## Overall
 
